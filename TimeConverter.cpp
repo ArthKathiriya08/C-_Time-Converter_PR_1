@@ -13,7 +13,7 @@ public:
     // Function to convert total seconds into HH:MM:SS format
     void secondsToTime()
     {
-        cout << "1. Second to time." << endl;
+        cout << endl << "1. Second to time." << endl;
         cout << "Enter total seconds: ";
         cin >> totalSeconds;
 
@@ -51,7 +51,7 @@ public:
 
         // Display total seconds
         cout << endl
-             << "Total Seconds = " << totalSeconds << endl;
+             << "Total Seconds = " << totalSeconds  << endl << endl;
     }
 };
 
